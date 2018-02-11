@@ -1,4 +1,4 @@
-[header=1]# Minecraft Mod Public License
+#Minecraft Mod Public License
 Version 2.0.3
 
 
