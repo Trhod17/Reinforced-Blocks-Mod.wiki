@@ -1,4 +1,4 @@
-#Minecraft Mod Public License
+# Minecraft Mod Public License
 Version 2.0.3
 
 
@@ -121,12 +121,12 @@ A Modpack Creator is granted the right to distribute the Mod as part of a Modpac
 Modpacks containing the Mod may not be used to generate revenue unless specifically granted this right by the Author.
 
 
-## Author re[header=r]sponsibilities
+## Author responsibilities
 
 The Author must make the Mod source freely and publicly available.
 
 
-##[header=r] Author rights
+## Author rights
 
 The Author may grant a User the status of Contributor or Author.
 The Author retains the right to the Mod name.
